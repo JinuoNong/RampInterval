@@ -5,11 +5,11 @@
 *.exe
 *.out
 *.duckdb_extension
-bin/
-build/
-tmp/
-replay/
-smoke/
+/bin/
+/build/
+/tmp/
+/replay/
+/smoke/
 
 # Python
 __pycache__/
