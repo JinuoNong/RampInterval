@@ -1,0 +1,457 @@
+{
+  "status": "passed",
+  "smoke": false,
+  "duckdb": "1.5.6",
+  "extension_sha256": "c2db55115cb209392135a38526ebf580188c5835d63174db2adbc36d921a753a",
+  "threads": 16,
+  "warmups": 1,
+  "repetitions": 3,
+  "clock": "perf_counter_ns, execute + fetchnumpy of active (qid, agg_val), no sort",
+  "reference": "native SQL by q.rowid, exact Q1/Q2, relative error <=1e-7 otherwise, absolute at zero",
+  "cases": [
+    {
+      "dataset": "ClickBench_Sess_1M",
+      "workload": "Q1",
+      "tau": 0,
+      "nS": 1102628,
+      "nR": 200000,
+      "sql": {
+        "extension": "SELECT qid, agg_val FROM ramp_overlap_agg('s_tbl','q_tbl','Q1',0)",
+        "native": "SELECT q.rowid AS qid, SUM((LEAST(q.en, s.en) - GREATEST(q.st, s.st))::DOUBLE * s.w) AS agg_val\n        FROM q_tbl q JOIN s_tbl s ON q.k = s.k\n        AND q.st + 0 < s.en AND s.st + 0 < q.en\n        WHERE q.st + 0 < q.en AND s.st + 0 < s.en\n        GROUP BY q.rowid"
+      },
+      "exact_required": true,
+      "runs": [
+        {
+          "rep": 0,
+          "warmup": true,
+          "order": [
+            "native",
+            "extension"
+          ],
+          "native_ms": 87263.159213,
+          "extension_ms": 220.283666,
+          "scan_ms": 60.27538585662842,
+          "exec_ms": 152.12252521514893,
+          "parity": {
+            "active_q": 200000,
+            "absent_both": 0,
+            "unequal_values": 0,
+            "max_abs_err": 0.0,
+            "max_rel_err": 0.0,
+            "worst_rel_qid": 0,
+            "native_at_worst": 4040290.0,
+            "extension_at_worst": 4040290.0,
+            "pass": true
+          }
+        },
+        {
+          "rep": 1,
+          "warmup": false,
+          "order": [
+            "extension",
+            "native"
+          ],
+          "extension_ms": 181.011696,
+          "scan_ms": 45.28678512573242,
+          "exec_ms": 124.92572975158691,
+          "native_ms": 95849.476759,
+          "parity": {
+            "active_q": 200000,
+            "absent_both": 0,
+            "unequal_values": 0,
+            "max_abs_err": 0.0,
+            "max_rel_err": 0.0,
+            "worst_rel_qid": 0,
+            "native_at_worst": 4040290.0,
+            "extension_at_worst": 4040290.0,
+            "pass": true
+          }
+        },
+        {
+          "rep": 2,
+          "warmup": false,
+          "order": [
+            "native",
+            "extension"
+          ],
+          "native_ms": 119638.388819,
+          "extension_ms": 248.873237,
+          "scan_ms": 53.62217998504639,
+          "exec_ms": 183.01485061645508,
+          "parity": {
+            "active_q": 200000,
+            "absent_both": 0,
+            "unequal_values": 0,
+            "max_abs_err": 0.0,
+            "max_rel_err": 0.0,
+            "worst_rel_qid": 0,
+            "native_at_worst": 4040290.0,
+            "extension_at_worst": 4040290.0,
+            "pass": true
+          }
+        },
+        {
+          "rep": 3,
+          "warmup": false,
+          "order": [
+            "extension",
+            "native"
+          ],
+          "extension_ms": 190.465337,
+          "scan_ms": 40.653645515441895,
+          "exec_ms": 139.55009746551514,
+          "native_ms": 88036.92094,
+          "parity": {
+            "active_q": 200000,
+            "absent_both": 0,
+            "unequal_values": 0,
+            "max_abs_err": 0.0,
+            "max_rel_err": 0.0,
+            "worst_rel_qid": 0,
+            "native_at_worst": 4040290.0,
+            "extension_at_worst": 4040290.0,
+            "pass": true
+          }
+        }
+      ],
+      "median_native_ms": 95849.476759,
+      "median_extension_ms": 190.465337,
+      "median_scan_ms": 45.28678512573242,
+      "median_exec_ms": 139.55009746551514,
+      "speedup": 503.23842788779984
+    },
+    {
+      "dataset": "ClickBench_Sess_1M",
+      "workload": "Q2",
+      "tau": 1800,
+      "nS": 1102628,
+      "nR": 200000,
+      "sql": {
+        "extension": "SELECT qid, agg_val FROM ramp_overlap_agg('s_tbl','q_tbl','Q2',1800)",
+        "native": "SELECT q.rowid AS qid, SUM(((LEAST(q.en, s.en) - GREATEST(q.st, s.st)) - 1800)::DOUBLE * s.w) AS agg_val\n        FROM q_tbl q JOIN s_tbl s ON q.k = s.k\n        AND q.st + 1800 < s.en AND s.st + 1800 < q.en\n        WHERE q.st + 1800 < q.en AND s.st + 1800 < s.en\n        GROUP BY q.rowid"
+      },
+      "exact_required": true,
+      "runs": [
+        {
+          "rep": 0,
+          "warmup": true,
+          "order": [
+            "native",
+            "extension"
+          ],
+          "native_ms": 12071.147257,
+          "extension_ms": 142.993694,
+          "scan_ms": 51.68014717102051,
+          "exec_ms": 84.8575611114502,
+          "parity": {
+            "active_q": 199675,
+            "absent_both": 325,
+            "unequal_values": 0,
+            "max_abs_err": 0.0,
+            "max_rel_err": 0.0,
+            "worst_rel_qid": 0,
+            "native_at_worst": 1888271.0,
+            "extension_at_worst": 1888271.0,
+            "pass": true
+          }
+        },
+        {
+          "rep": 1,
+          "warmup": false,
+          "order": [
+            "extension",
+            "native"
+          ],
+          "extension_ms": 128.454911,
+          "scan_ms": 40.19889163970947,
+          "exec_ms": 78.46822547912598,
+          "native_ms": 12181.727945,
+          "parity": {
+            "active_q": 199675,
+            "absent_both": 325,
+            "unequal_values": 0,
+            "max_abs_err": 0.0,
+            "max_rel_err": 0.0,
+            "worst_rel_qid": 0,
+            "native_at_worst": 1888271.0,
+            "extension_at_worst": 1888271.0,
+            "pass": true
+          }
+        },
+        {
+          "rep": 2,
+          "warmup": false,
+          "order": [
+            "native",
+            "extension"
+          ],
+          "native_ms": 12083.569249,
+          "extension_ms": 144.598175,
+          "scan_ms": 44.22212505340576,
+          "exec_ms": 84.57950115203857,
+          "parity": {
+            "active_q": 199675,
+            "absent_both": 325,
+            "unequal_values": 0,
+            "max_abs_err": 0.0,
+            "max_rel_err": 0.0,
+            "worst_rel_qid": 0,
+            "native_at_worst": 1888271.0,
+            "extension_at_worst": 1888271.0,
+            "pass": true
+          }
+        },
+        {
+          "rep": 3,
+          "warmup": false,
+          "order": [
+            "extension",
+            "native"
+          ],
+          "extension_ms": 137.769318,
+          "scan_ms": 43.40680122375488,
+          "exec_ms": 82.95439529418945,
+          "native_ms": 12579.151242,
+          "parity": {
+            "active_q": 199675,
+            "absent_both": 325,
+            "unequal_values": 0,
+            "max_abs_err": 0.0,
+            "max_rel_err": 0.0,
+            "worst_rel_qid": 0,
+            "native_at_worst": 1888271.0,
+            "extension_at_worst": 1888271.0,
+            "pass": true
+          }
+        }
+      ],
+      "median_native_ms": 12181.727945,
+      "median_extension_ms": 137.769318,
+      "median_scan_ms": 43.40680122375488,
+      "median_exec_ms": 82.95439529418945,
+      "speedup": 88.42119654682475
+    },
+    {
+      "dataset": "ClickBench_Sess_1M",
+      "workload": "Q3",
+      "tau": 0,
+      "nS": 1102628,
+      "nR": 200000,
+      "sql": {
+        "extension": "SELECT qid, agg_val FROM ramp_overlap_agg('s_tbl','q_tbl','Q3',0)",
+        "native": "SELECT q.rowid AS qid, SUM(((LEAST(q.en, s.en) - GREATEST(q.st, s.st))::DOUBLE / (s.en - s.st)::DOUBLE) * s.w) AS agg_val\n        FROM q_tbl q JOIN s_tbl s ON q.k = s.k\n        AND q.st + 0 < s.en AND s.st + 0 < q.en\n        WHERE q.st + 0 < q.en AND s.st + 0 < s.en\n        GROUP BY q.rowid"
+      },
+      "exact_required": false,
+      "runs": [
+        {
+          "rep": 0,
+          "warmup": true,
+          "order": [
+            "native",
+            "extension"
+          ],
+          "native_ms": 96121.662579,
+          "extension_ms": 184.387719,
+          "scan_ms": 46.87670707702637,
+          "exec_ms": 126.8720121383667,
+          "parity": {
+            "active_q": 200000,
+            "absent_both": 0,
+            "unequal_values": 197748,
+            "max_abs_err": 1.0054500307887793e-06,
+            "max_rel_err": 4.6578361327630556e-11,
+            "worst_rel_qid": 88036,
+            "native_at_worst": 32.37995226459524,
+            "extension_at_worst": 32.379952263087034,
+            "pass": true
+          }
+        },
+        {
+          "rep": 1,
+          "warmup": false,
+          "order": [
+            "extension",
+            "native"
+          ],
+          "extension_ms": 181.394869,
+          "scan_ms": 37.54847431182861,
+          "exec_ms": 132.443097114563,
+          "native_ms": 91784.936512,
+          "parity": {
+            "active_q": 200000,
+            "absent_both": 0,
+            "unequal_values": 197740,
+            "max_abs_err": 1.0054500307887793e-06,
+            "max_rel_err": 4.6578361327630556e-11,
+            "worst_rel_qid": 88036,
+            "native_at_worst": 32.37995226459524,
+            "extension_at_worst": 32.379952263087034,
+            "pass": true
+          }
+        },
+        {
+          "rep": 2,
+          "warmup": false,
+          "order": [
+            "native",
+            "extension"
+          ],
+          "native_ms": 88235.623516,
+          "extension_ms": 187.494629,
+          "scan_ms": 48.14750957489014,
+          "exec_ms": 128.44505882263184,
+          "parity": {
+            "active_q": 200000,
+            "absent_both": 0,
+            "unequal_values": 197748,
+            "max_abs_err": 1.0054500307887793e-06,
+            "max_rel_err": 4.6578361327630556e-11,
+            "worst_rel_qid": 88036,
+            "native_at_worst": 32.37995226459524,
+            "extension_at_worst": 32.379952263087034,
+            "pass": true
+          }
+        },
+        {
+          "rep": 3,
+          "warmup": false,
+          "order": [
+            "extension",
+            "native"
+          ],
+          "extension_ms": 179.600716,
+          "scan_ms": 38.07988929748535,
+          "exec_ms": 129.97368144989014,
+          "native_ms": 89307.337121,
+          "parity": {
+            "active_q": 200000,
+            "absent_both": 0,
+            "unequal_values": 197748,
+            "max_abs_err": 1.0054500307887793e-06,
+            "max_rel_err": 4.6578361327630556e-11,
+            "worst_rel_qid": 88036,
+            "native_at_worst": 32.37995226459524,
+            "extension_at_worst": 32.379952263087034,
+            "pass": true
+          }
+        }
+      ],
+      "median_native_ms": 89307.337121,
+      "median_extension_ms": 181.394869,
+      "median_scan_ms": 38.07988929748535,
+      "median_exec_ms": 129.97368144989014,
+      "speedup": 492.336622382632
+    },
+    {
+      "dataset": "TPCH_BySupp_6Mx600k",
+      "workload": "Q4",
+      "tau": 864000,
+      "nS": 6001215,
+      "nR": 600000,
+      "sql": {
+        "extension": "SELECT qid, agg_val FROM ramp_overlap_agg('s_tbl','q_tbl','Q4',864000)",
+        "native": "SELECT q.rowid AS qid, SUM(s.w) AS agg_val\n        FROM q_tbl q JOIN s_tbl s ON q.k = s.k\n        AND q.st + 864000 <= s.en AND s.st + 864000 <= q.en\n        WHERE q.st + 864000 <= q.en AND s.st + 864000 <= s.en\n        GROUP BY q.rowid"
+      },
+      "exact_required": false,
+      "runs": [
+        {
+          "rep": 0,
+          "warmup": true,
+          "order": [
+            "native",
+            "extension"
+          ],
+          "native_ms": 315.432379,
+          "extension_ms": 450.322909,
+          "scan_ms": 237.57029151916504,
+          "exec_ms": 191.9752960205078,
+          "parity": {
+            "active_q": 419548,
+            "absent_both": 180452,
+            "unequal_values": 97427,
+            "max_abs_err": 2.3283064365386963e-10,
+            "max_rel_err": 4.539794989469559e-16,
+            "worst_rel_qid": 479809,
+            "native_at_worst": 384649.49000000017,
+            "extension_at_worst": 384649.49,
+            "pass": true
+          }
+        },
+        {
+          "rep": 1,
+          "warmup": false,
+          "order": [
+            "extension",
+            "native"
+          ],
+          "extension_ms": 422.013021,
+          "scan_ms": 212.18087100982666,
+          "exec_ms": 180.3058795928955,
+          "native_ms": 341.22001,
+          "parity": {
+            "active_q": 419548,
+            "absent_both": 180452,
+            "unequal_values": 97262,
+            "max_abs_err": 2.3283064365386963e-10,
+            "max_rel_err": 4.293690408753655e-16,
+            "worst_rel_qid": 170501,
+            "native_at_worst": 542262.2999999998,
+            "extension_at_worst": 542262.3,
+            "pass": true
+          }
+        },
+        {
+          "rep": 2,
+          "warmup": false,
+          "order": [
+            "native",
+            "extension"
+          ],
+          "native_ms": 357.552152,
+          "extension_ms": 426.154677,
+          "scan_ms": 208.2196397781372,
+          "exec_ms": 192.6999855041504,
+          "parity": {
+            "active_q": 419548,
+            "absent_both": 180452,
+            "unequal_values": 97666,
+            "max_abs_err": 2.3283064365386963e-10,
+            "max_rel_err": 4.287049329008014e-16,
+            "worst_rel_qid": 412263,
+            "native_at_worst": 271551.1600000001,
+            "extension_at_worst": 271551.16,
+            "pass": true
+          }
+        },
+        {
+          "rep": 3,
+          "warmup": false,
+          "order": [
+            "extension",
+            "native"
+          ],
+          "extension_ms": 460.208209,
+          "scan_ms": 239.7488784790039,
+          "exec_ms": 190.04207134246826,
+          "native_ms": 321.130113,
+          "parity": {
+            "active_q": 419548,
+            "absent_both": 180452,
+            "unequal_values": 97194,
+            "max_abs_err": 2.3283064365386963e-10,
+            "max_rel_err": 4.410892742177093e-16,
+            "worst_rel_qid": 335969,
+            "native_at_worst": 197945.17000000007,
+            "extension_at_worst": 197945.16999999998,
+            "pass": true
+          }
+        }
+      ],
+      "median_native_ms": 341.22001,
+      "median_extension_ms": 426.154677,
+      "median_scan_ms": 212.18087100982666,
+      "median_exec_ms": 190.04207134246826,
+      "speedup": 0.8006952133016247
+    }
+  ]
+}

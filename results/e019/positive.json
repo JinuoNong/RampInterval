@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "H": [
+    1,
+    6
+  ],
+  "values": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "functions": 5460,
+  "band_comparisons": 104372,
+  "greedy_vs_dp": 31525,
+  "thresholds": "all distinct band optima for each function"
+}

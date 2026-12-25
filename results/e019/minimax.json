@@ -1,0 +1,1241 @@
+{
+  "experiment": "vldb27_ramp_interval_e019",
+  "self_test": false,
+  "negative_controls": {
+    "corrupt_endpoint_rejected": true,
+    "extra_guard_distinguishes": true,
+    "duration_equality_count": [
+      1,
+      0
+    ],
+    "jump_omission": [
+      14,
+      3
+    ]
+  },
+  "exhaustive": {
+    "max_L": 16,
+    "partitions": 65535,
+    "budget_cases": 136,
+    "max_abs_error_gap": 7.45931094670027e-17
+  },
+  "integer": [
+    {
+      "Lmax": 1000000,
+      "J": 8,
+      "cells_used": 8,
+      "minimax_error": 0.04457113192249309,
+      "certificate": {
+        "infeasible_numerator": "822192263649775930",
+        "feasible_numerator": "822192263649775931",
+        "denominator": "18446744073709551616"
+      },
+      "cells": [
+        {
+          "a": 1,
+          "b": 5,
+          "c": 2,
+          "n_per_input": 4,
+          "shift": 1,
+          "materialized_per_input": 4,
+          "lower_bound": 0.03862932858823699
+        },
+        {
+          "a": 6,
+          "b": 33,
+          "c": 14,
+          "n_per_input": 27,
+          "shift": 8,
+          "materialized_per_input": 27,
+          "lower_bound": 0.04406714862138922
+        },
+        {
+          "a": 34,
+          "b": 188,
+          "c": 80,
+          "n_per_input": 154,
+          "shift": 46,
+          "materialized_per_input": 154,
+          "lower_bound": 0.044336666666838255
+        },
+        {
+          "a": 189,
+          "b": 1049,
+          "c": 445,
+          "n_per_input": 860,
+          "shift": 256,
+          "materialized_per_input": 860,
+          "lower_bound": 0.04452621486166385
+        },
+        {
+          "a": 1050,
+          "b": 5832,
+          "c": 2475,
+          "n_per_input": 4782,
+          "shift": 1425,
+          "materialized_per_input": 4782,
+          "lower_bound": 0.04456274666377947
+        },
+        {
+          "a": 5833,
+          "b": 32403,
+          "c": 13748,
+          "n_per_input": 26570,
+          "shift": 7915,
+          "materialized_per_input": 26570,
+          "lower_bound": 0.04457029862591218
+        },
+        {
+          "a": 32404,
+          "b": 180011,
+          "c": 76375,
+          "n_per_input": 147607,
+          "shift": 43971,
+          "materialized_per_input": 0,
+          "lower_bound": 0.044571131922493165
+        },
+        {
+          "a": 180012,
+          "b": 1000000,
+          "c": 424278,
+          "n_per_input": 819988,
+          "shift": 244266,
+          "materialized_per_input": 0,
+          "lower_bound": 0.04457091385107552
+        }
+      ],
+      "probes": {
+        "rows_per_weight_scheme": 156,
+        "probes_per_scheme": 119,
+        "pairs_per_scheme": 18564,
+        "empty_probes": 2,
+        "signed_affine_mismatches": 0,
+        "max_fit_vs_direct_over_truth": 2.374532549732073e-14,
+        "max_fit_vs_sqrt_relative": 0.04116587781080651
+      }
+    },
+    {
+      "Lmax": 1000000,
+      "J": 16,
+      "cells_used": 16,
+      "minimax_error": 0.01081847942301855,
+      "certificate": {
+        "infeasible_numerator": "199565721183116120",
+        "feasible_numerator": "199565721183116121",
+        "denominator": "18446744073709551616"
+      },
+      "cells": [
+        {
+          "a": 1,
+          "b": 2,
+          "c": 1,
+          "lower_bound": 0.0,
+          "materialized_per_input": 0
+        },
+        {
+          "a": 3,
+          "b": 7,
+          "c": 5,
+          "n_per_input": 4,
+          "shift": 2,
+          "materialized_per_input": 4,
+          "lower_bound": 0.010659265136234523
+        },
+        {
+          "a": 8,
+          "b": 18,
+          "c": 12,
+          "n_per_input": 10,
+          "shift": 4,
+          "materialized_per_input": 10,
+          "lower_bound": 0.01020514433643792
+        },
+        {
+          "a": 19,
+          "b": 43,
+          "c": 29,
+          "n_per_input": 24,
+          "shift": 10,
+          "materialized_per_input": 24,
+          "lower_bound": 0.010338315629098425
+        },
+        {
+          "a": 44,
+          "b": 101,
+          "c": 67,
+          "n_per_input": 57,
+          "shift": 23,
+          "materialized_per_input": 57,
+          "lower_bound": 0.01070951615764989
+        },
+        {
+          "a": 102,
+          "b": 235,
+          "c": 155,
+          "n_per_input": 133,
+          "shift": 53,
+          "materialized_per_input": 133,
+          "lower_bound": 0.010805464316205294
+        },
+        {
+          "a": 236,
+          "b": 544,
+          "c": 358,
+          "n_per_input": 308,
+          "shift": 122,
+          "materialized_per_input": 308,
+          "lower_bound": 0.010818479423018624
+        },
+        {
+          "a": 545,
+          "b": 1256,
+          "c": 827,
+          "n_per_input": 711,
+          "shift": 282,
+          "materialized_per_input": 711,
+          "lower_bound": 0.010812961371066535
+        },
+        {
+          "a": 1257,
+          "b": 2897,
+          "c": 1908,
+          "n_per_input": 1640,
+          "shift": 651,
+          "materialized_per_input": 1640,
+          "lower_bound": 0.010814160714153262
+        },
+        {
+          "a": 2898,
+          "b": 6680,
+          "c": 4400,
+          "n_per_input": 3782,
+          "shift": 1502,
+          "materialized_per_input": 3782,
+          "lower_bound": 0.010818003203453752
+        },
+        {
+          "a": 6681,
+          "b": 15400,
+          "c": 10143,
+          "n_per_input": 8719,
+          "shift": 3462,
+          "materialized_per_input": 8719,
+          "lower_bound": 0.01081807236895451
+        },
+        {
+          "a": 15401,
+          "b": 35500,
+          "c": 23382,
+          "n_per_input": 20099,
+          "shift": 7981,
+          "materialized_per_input": 20099,
+          "lower_bound": 0.01081808326892012
+        },
+        {
+          "a": 35501,
+          "b": 81832,
+          "c": 53899,
+          "n_per_input": 46331,
+          "shift": 18398,
+          "materialized_per_input": 46331,
+          "lower_bound": 0.010818269660000357
+        },
+        {
+          "a": 81833,
+          "b": 188631,
+          "c": 124243,
+          "n_per_input": 106798,
+          "shift": 42410,
+          "materialized_per_input": 0,
+          "lower_bound": 0.010818389018866496
+        },
+        {
+          "a": 188632,
+          "b": 434811,
+          "c": 286390,
+          "n_per_input": 246179,
+          "shift": 97758,
+          "materialized_per_input": 0,
+          "lower_bound": 0.01081842210645799
+        },
+        {
+          "a": 434812,
+          "b": 1000000,
+          "c": 659403,
+          "n_per_input": 565188,
+          "shift": 224591,
+          "materialized_per_input": 0,
+          "lower_bound": 0.01076006235384661
+        }
+      ],
+      "probes": {
+        "rows_per_weight_scheme": 308,
+        "probes_per_scheme": 233,
+        "pairs_per_scheme": 71764,
+        "empty_probes": 2,
+        "signed_affine_mismatches": 0,
+        "max_fit_vs_direct_over_truth": 1.778193591219357e-14,
+        "max_fit_vs_sqrt_relative": 0.009902261706174018
+      }
+    },
+    {
+      "Lmax": 1000000,
+      "J": 32,
+      "cells_used": 32,
+      "minimax_error": 0.0025326180608576912,
+      "certificate": {
+        "infeasible_numerator": "46718557205096396",
+        "feasible_numerator": "46718557205096397",
+        "denominator": "18446744073709551616"
+      },
+      "cells": [
+        {
+          "a": 1,
+          "b": 2,
+          "c": 1,
+          "lower_bound": 0.0,
+          "materialized_per_input": 0
+        },
+        {
+          "a": 3,
+          "b": 4,
+          "c": 3,
+          "lower_bound": 0.0,
+          "materialized_per_input": 0
+        },
+        {
+          "a": 5,
+          "b": 7,
+          "c": 6,
+          "n_per_input": 2,
+          "shift": 1,
+          "materialized_per_input": 2,
+          "lower_bound": 0.001754478074670373
+        },
+        {
+          "a": 8,
+          "b": 11,
+          "c": 9,
+          "n_per_input": 3,
+          "shift": 1,
+          "materialized_per_input": 3,
+          "lower_bound": 0.0014755607466657343
+        },
+        {
+          "a": 12,
+          "b": 17,
+          "c": 14,
+          "n_per_input": 5,
+          "shift": 2,
+          "materialized_per_input": 5,
+          "lower_bound": 0.0018681876776469215
+        },
+        {
+          "a": 18,
+          "b": 26,
+          "c": 22,
+          "n_per_input": 8,
+          "shift": 4,
+          "materialized_per_input": 8,
+          "lower_bound": 0.002092206503271903
+        },
+        {
+          "a": 27,
+          "b": 40,
+          "c": 33,
+          "n_per_input": 13,
+          "shift": 6,
+          "materialized_per_input": 13,
+          "lower_bound": 0.0024088336555290013
+        },
+        {
+          "a": 41,
+          "b": 61,
+          "c": 50,
+          "n_per_input": 20,
+          "shift": 9,
+          "materialized_per_input": 20,
+          "lower_bound": 0.002462334010608576
+        },
+        {
+          "a": 62,
+          "b": 92,
+          "c": 76,
+          "n_per_input": 30,
+          "shift": 14,
+          "materialized_per_input": 30,
+          "lower_bound": 0.002427222518734583
+        },
+        {
+          "a": 93,
+          "b": 139,
+          "c": 114,
+          "n_per_input": 46,
+          "shift": 21,
+          "materialized_per_input": 46,
+          "lower_bound": 0.0025188033430215075
+        },
+        {
+          "a": 140,
+          "b": 209,
+          "c": 171,
+          "n_per_input": 69,
+          "shift": 31,
+          "materialized_per_input": 69,
+          "lower_bound": 0.0025044591416370997
+        },
+        {
+          "a": 210,
+          "b": 314,
+          "c": 257,
+          "n_per_input": 104,
+          "shift": 47,
+          "materialized_per_input": 104,
+          "lower_bound": 0.002524350566748995
+        },
+        {
+          "a": 315,
+          "b": 471,
+          "c": 385,
+          "n_per_input": 156,
+          "shift": 70,
+          "materialized_per_input": 156,
+          "lower_bound": 0.0025243792650154755
+        },
+        {
+          "a": 472,
+          "b": 706,
+          "c": 577,
+          "n_per_input": 234,
+          "shift": 105,
+          "materialized_per_input": 234,
+          "lower_bound": 0.002528777340477908
+        },
+        {
+          "a": 707,
+          "b": 1057,
+          "c": 864,
+          "n_per_input": 350,
+          "shift": 157,
+          "materialized_per_input": 350,
+          "lower_bound": 0.002522795012466381
+        },
+        {
+          "a": 1058,
+          "b": 1583,
+          "c": 1294,
+          "n_per_input": 525,
+          "shift": 236,
+          "materialized_per_input": 525,
+          "lower_bound": 0.002532618060857673
+        },
+        {
+          "a": 1584,
+          "b": 2370,
+          "c": 1938,
+          "n_per_input": 786,
+          "shift": 354,
+          "materialized_per_input": 786,
+          "lower_bound": 0.002532555351166319
+        },
+        {
+          "a": 2371,
+          "b": 3547,
+          "c": 2900,
+          "n_per_input": 1176,
+          "shift": 529,
+          "materialized_per_input": 1176,
+          "lower_bound": 0.002530723258475573
+        },
+        {
+          "a": 3548,
+          "b": 5308,
+          "c": 4340,
+          "n_per_input": 1760,
+          "shift": 792,
+          "materialized_per_input": 1760,
+          "lower_bound": 0.0025312332974973604
+        },
+        {
+          "a": 5309,
+          "b": 7943,
+          "c": 6494,
+          "n_per_input": 2634,
+          "shift": 1185,
+          "materialized_per_input": 2634,
+          "lower_bound": 0.0025319423837073755
+        },
+        {
+          "a": 7944,
+          "b": 11885,
+          "c": 9717,
+          "n_per_input": 3941,
+          "shift": 1773,
+          "materialized_per_input": 3941,
+          "lower_bound": 0.0025315989692975393
+        },
+        {
+          "a": 11886,
+          "b": 17784,
+          "c": 14539,
+          "n_per_input": 5898,
+          "shift": 2653,
+          "materialized_per_input": 5898,
+          "lower_bound": 0.0025325748357191103
+        },
+        {
+          "a": 17785,
+          "b": 26610,
+          "c": 21755,
+          "n_per_input": 8825,
+          "shift": 3970,
+          "materialized_per_input": 8825,
+          "lower_bound": 0.0025324962460102412
+        },
+        {
+          "a": 26611,
+          "b": 39815,
+          "c": 32550,
+          "n_per_input": 13204,
+          "shift": 5939,
+          "materialized_per_input": 13204,
+          "lower_bound": 0.002532337931822508
+        },
+        {
+          "a": 39816,
+          "b": 59573,
+          "c": 48703,
+          "n_per_input": 19757,
+          "shift": 8887,
+          "materialized_per_input": 19757,
+          "lower_bound": 0.0025325204974353086
+        },
+        {
+          "a": 59574,
+          "b": 89135,
+          "c": 72871,
+          "n_per_input": 29561,
+          "shift": 13297,
+          "materialized_per_input": 29561,
+          "lower_bound": 0.0025325108017285945
+        },
+        {
+          "a": 89136,
+          "b": 133366,
+          "c": 109031,
+          "n_per_input": 44230,
+          "shift": 19895,
+          "materialized_per_input": 44230,
+          "lower_bound": 0.002532524582466173
+        },
+        {
+          "a": 133367,
+          "b": 199546,
+          "c": 163134,
+          "n_per_input": 66179,
+          "shift": 29767,
+          "materialized_per_input": 0,
+          "lower_bound": 0.0025326014399363085
+        },
+        {
+          "a": 199547,
+          "b": 298566,
+          "c": 244086,
+          "n_per_input": 99019,
+          "shift": 44539,
+          "materialized_per_input": 0,
+          "lower_bound": 0.0025326159568023823
+        },
+        {
+          "a": 298567,
+          "b": 446721,
+          "c": 365207,
+          "n_per_input": 148154,
+          "shift": 66640,
+          "materialized_per_input": 0,
+          "lower_bound": 0.002532599128674162
+        },
+        {
+          "a": 446722,
+          "b": 668394,
+          "c": 546431,
+          "n_per_input": 221672,
+          "shift": 99709,
+          "materialized_per_input": 0,
+          "lower_bound": 0.002532617543685624
+        },
+        {
+          "a": 668395,
+          "b": 1000000,
+          "c": 817554,
+          "n_per_input": 331605,
+          "shift": 149159,
+          "materialized_per_input": 0,
+          "lower_bound": 0.002531797129279236
+        }
+      ],
+      "probes": {
+        "rows_per_weight_scheme": 604,
+        "probes_per_scheme": 455,
+        "pairs_per_scheme": 274820,
+        "empty_probes": 2,
+        "signed_affine_mismatches": 0,
+        "max_fit_vs_direct_over_truth": 2.1531386079314395e-14,
+        "max_fit_vs_sqrt_relative": 0.0022574827201231953
+      }
+    },
+    {
+      "Lmax": 1000000000,
+      "J": 8,
+      "cells_used": 8,
+      "minimax_error": 0.09740246758216389,
+      "certificate": {
+        "infeasible_numerator": "1796758391635968763",
+        "feasible_numerator": "1796758391635968764",
+        "denominator": "18446744073709551616"
+      },
+      "cells": [
+        {
+          "a": 1,
+          "b": 13,
+          "c": 4,
+          "n_per_input": 12,
+          "shift": 3,
+          "materialized_per_input": 12,
+          "lower_bound": 0.09547388511644604
+        },
+        {
+          "a": 14,
+          "b": 185,
+          "c": 51,
+          "n_per_input": 171,
+          "shift": 37,
+          "materialized_per_input": 171,
+          "lower_bound": 0.09728894910502509
+        },
+        {
+          "a": 186,
+          "b": 2461,
+          "c": 677,
+          "n_per_input": 2275,
+          "shift": 491,
+          "materialized_per_input": 2275,
+          "lower_bound": 0.09737917047175587
+        },
+        {
+          "a": 2462,
+          "b": 32585,
+          "c": 8957,
+          "n_per_input": 30123,
+          "shift": 6495,
+          "materialized_per_input": 30123,
+          "lower_bound": 0.09740043813238904
+        },
+        {
+          "a": 32586,
+          "b": 431293,
+          "c": 118550,
+          "n_per_input": 398707,
+          "shift": 85964,
+          "materialized_per_input": 0,
+          "lower_bound": 0.09740233207604
+        },
+        {
+          "a": 431294,
+          "b": 5708415,
+          "c": 1569078,
+          "n_per_input": 5277121,
+          "shift": 1137784,
+          "materialized_per_input": 0,
+          "lower_bound": 0.09740245627278635
+        },
+        {
+          "a": 5708416,
+          "b": 75554060,
+          "c": 20767619,
+          "n_per_input": 69845644,
+          "shift": 15059203,
+          "materialized_per_input": 0,
+          "lower_bound": 0.09740246758216388
+        },
+        {
+          "a": 75554061,
+          "b": 1000000000,
+          "c": 274870990,
+          "n_per_input": 924445939,
+          "shift": 199316929,
+          "materialized_per_input": 0,
+          "lower_bound": 0.09740246686616336
+        }
+      ],
+      "probes": {
+        "rows_per_weight_scheme": 160,
+        "probes_per_scheme": 122,
+        "pairs_per_scheme": 19520,
+        "empty_probes": 2,
+        "signed_affine_mismatches": 0,
+        "max_fit_vs_direct_over_truth": 8.546536049073243e-13,
+        "max_fit_vs_sqrt_relative": 0.0954738851164461
+      }
+    },
+    {
+      "Lmax": 1000000000,
+      "J": 16,
+      "cells_used": 16,
+      "minimax_error": 0.025394193173515482,
+      "certificate": {
+        "infeasible_numerator": "468440182430182151",
+        "feasible_numerator": "468440182430182152",
+        "denominator": "18446744073709551616"
+      },
+      "cells": [
+        {
+          "a": 1,
+          "b": 3,
+          "c": 2,
+          "n_per_input": 2,
+          "shift": 1,
+          "materialized_per_input": 2,
+          "lower_bound": 0.017332380120999323
+        },
+        {
+          "a": 4,
+          "b": 14,
+          "c": 7,
+          "n_per_input": 10,
+          "shift": 3,
+          "materialized_per_input": 10,
+          "lower_bound": 0.023848329736117592
+        },
+        {
+          "a": 15,
+          "b": 54,
+          "c": 28,
+          "n_per_input": 39,
+          "shift": 13,
+          "materialized_per_input": 39,
+          "lower_bound": 0.02518884567018407
+        },
+        {
+          "a": 55,
+          "b": 198,
+          "c": 104,
+          "n_per_input": 143,
+          "shift": 49,
+          "materialized_per_input": 143,
+          "lower_bound": 0.025204740304790085
+        },
+        {
+          "a": 199,
+          "b": 719,
+          "c": 378,
+          "n_per_input": 520,
+          "shift": 179,
+          "materialized_per_input": 520,
+          "lower_bound": 0.025345783699400753
+        },
+        {
+          "a": 720,
+          "b": 2604,
+          "c": 1369,
+          "n_per_input": 1884,
+          "shift": 649,
+          "materialized_per_input": 1884,
+          "lower_bound": 0.0253844719961117
+        },
+        {
+          "a": 2605,
+          "b": 9423,
+          "c": 4954,
+          "n_per_input": 6818,
+          "shift": 2349,
+          "materialized_per_input": 6818,
+          "lower_bound": 0.025390997539778543
+        },
+        {
+          "a": 9424,
+          "b": 34092,
+          "c": 17924,
+          "n_per_input": 24668,
+          "shift": 8500,
+          "materialized_per_input": 24668,
+          "lower_bound": 0.025394193173515524
+        },
+        {
+          "a": 34093,
+          "b": 123333,
+          "c": 64844,
+          "n_per_input": 89240,
+          "shift": 30751,
+          "materialized_per_input": 0,
+          "lower_bound": 0.025393913793773516
+        },
+        {
+          "a": 123334,
+          "b": 446169,
+          "c": 234580,
+          "n_per_input": 322835,
+          "shift": 111246,
+          "materialized_per_input": 0,
+          "lower_bound": 0.0253941371297122
+        },
+        {
+          "a": 446170,
+          "b": 1614052,
+          "c": 848612,
+          "n_per_input": 1167882,
+          "shift": 402442,
+          "materialized_per_input": 0,
+          "lower_bound": 0.025394189136240853
+        },
+        {
+          "a": 1614053,
+          "b": 5838953,
+          "c": 3069915,
+          "n_per_input": 4224900,
+          "shift": 1455862,
+          "materialized_per_input": 0,
+          "lower_bound": 0.025394191927078154
+        },
+        {
+          "a": 5838954,
+          "b": 21122837,
+          "c": 11105642,
+          "n_per_input": 15283883,
+          "shift": 5266688,
+          "materialized_per_input": 0,
+          "lower_bound": 0.02539419244320361
+        },
+        {
+          "a": 21122838,
+          "b": 76413390,
+          "c": 40175461,
+          "n_per_input": 55290552,
+          "shift": 19052623,
+          "materialized_per_input": 0,
+          "lower_bound": 0.025394192890730537
+        },
+        {
+          "a": 76413391,
+          "b": 276430955,
+          "c": 145337630,
+          "n_per_input": 200017564,
+          "shift": 68924239,
+          "materialized_per_input": 0,
+          "lower_bound": 0.025394193109801122
+        },
+        {
+          "a": 276430956,
+          "b": 1000000000,
+          "c": 525767017,
+          "n_per_input": 723569044,
+          "shift": 249336061,
+          "materialized_per_input": 0,
+          "lower_bound": 0.025393846493660638
+        }
+      ],
+      "probes": {
+        "rows_per_weight_scheme": 312,
+        "probes_per_scheme": 236,
+        "pairs_per_scheme": 73632,
+        "empty_probes": 2,
+        "signed_affine_mismatches": 0,
+        "max_fit_vs_direct_over_truth": 5.444040289606141e-13,
+        "max_fit_vs_sqrt_relative": 0.024056450809463288
+      }
+    },
+    {
+      "Lmax": 1000000000,
+      "J": 32,
+      "cells_used": 32,
+      "minimax_error": 0.006115136738324862,
+      "certificate": {
+        "infeasible_numerator": "112804362387617757",
+        "feasible_numerator": "112804362387617758",
+        "denominator": "18446744073709551616"
+      },
+      "cells": [
+        {
+          "a": 1,
+          "b": 2,
+          "c": 1,
+          "lower_bound": 0.0,
+          "materialized_per_input": 0
+        },
+        {
+          "a": 3,
+          "b": 5,
+          "c": 4,
+          "n_per_input": 2,
+          "shift": 1,
+          "materialized_per_input": 2,
+          "lower_bound": 0.004001096844976096
+        },
+        {
+          "a": 6,
+          "b": 11,
+          "c": 8,
+          "n_per_input": 5,
+          "shift": 2,
+          "materialized_per_input": 5,
+          "lower_bound": 0.005703941294888054
+        },
+        {
+          "a": 12,
+          "b": 22,
+          "c": 16,
+          "n_per_input": 10,
+          "shift": 4,
+          "materialized_per_input": 10,
+          "lower_bound": 0.005703941294887916
+        },
+        {
+          "a": 23,
+          "b": 43,
+          "c": 31,
+          "n_per_input": 20,
+          "shift": 8,
+          "materialized_per_input": 20,
+          "lower_bound": 0.006079561620172751
+        },
+        {
+          "a": 44,
+          "b": 82,
+          "c": 60,
+          "n_per_input": 38,
+          "shift": 16,
+          "materialized_per_input": 38,
+          "lower_bound": 0.0060309229381257465
+        },
+        {
+          "a": 83,
+          "b": 155,
+          "c": 113,
+          "n_per_input": 72,
+          "shift": 30,
+          "materialized_per_input": 72,
+          "lower_bound": 0.006069842704311583
+        },
+        {
+          "a": 156,
+          "b": 291,
+          "c": 213,
+          "n_per_input": 135,
+          "shift": 57,
+          "materialized_per_input": 135,
+          "lower_bound": 0.006049102305261911
+        },
+        {
+          "a": 292,
+          "b": 546,
+          "c": 399,
+          "n_per_input": 254,
+          "shift": 107,
+          "materialized_per_input": 254,
+          "lower_bound": 0.006095505659545844
+        },
+        {
+          "a": 547,
+          "b": 1023,
+          "c": 748,
+          "n_per_input": 476,
+          "shift": 201,
+          "materialized_per_input": 476,
+          "lower_bound": 0.006099045947643065
+        },
+        {
+          "a": 1024,
+          "b": 1916,
+          "c": 1401,
+          "n_per_input": 892,
+          "shift": 377,
+          "materialized_per_input": 892,
+          "lower_bound": 0.006108306876423555
+        },
+        {
+          "a": 1917,
+          "b": 3588,
+          "c": 2623,
+          "n_per_input": 1671,
+          "shift": 706,
+          "materialized_per_input": 1671,
+          "lower_bound": 0.006114336239583371
+        },
+        {
+          "a": 3589,
+          "b": 6717,
+          "c": 4910,
+          "n_per_input": 3128,
+          "shift": 1321,
+          "materialized_per_input": 3128,
+          "lower_bound": 0.006113065580731276
+        },
+        {
+          "a": 6718,
+          "b": 12574,
+          "c": 9191,
+          "n_per_input": 5856,
+          "shift": 2473,
+          "materialized_per_input": 5856,
+          "lower_bound": 0.006114477713093151
+        },
+        {
+          "a": 12575,
+          "b": 23537,
+          "c": 17204,
+          "n_per_input": 10962,
+          "shift": 4629,
+          "materialized_per_input": 10962,
+          "lower_bound": 0.006114909767423309
+        },
+        {
+          "a": 23538,
+          "b": 44057,
+          "c": 32203,
+          "n_per_input": 20519,
+          "shift": 8665,
+          "materialized_per_input": 20519,
+          "lower_bound": 0.006115010381281042
+        },
+        {
+          "a": 44058,
+          "b": 82465,
+          "c": 60276,
+          "n_per_input": 38407,
+          "shift": 16218,
+          "materialized_per_input": 38407,
+          "lower_bound": 0.0061149890028375535
+        },
+        {
+          "a": 82466,
+          "b": 154355,
+          "c": 112823,
+          "n_per_input": 71889,
+          "shift": 30357,
+          "materialized_per_input": 0,
+          "lower_bound": 0.00611502871949433
+        },
+        {
+          "a": 154356,
+          "b": 288916,
+          "c": 211177,
+          "n_per_input": 134560,
+          "shift": 56821,
+          "materialized_per_input": 0,
+          "lower_bound": 0.006115131862255899
+        },
+        {
+          "a": 288917,
+          "b": 540780,
+          "c": 395273,
+          "n_per_input": 251863,
+          "shift": 106356,
+          "materialized_per_input": 0,
+          "lower_bound": 0.006115107120523897
+        },
+        {
+          "a": 540781,
+          "b": 1012207,
+          "c": 739853,
+          "n_per_input": 471426,
+          "shift": 199072,
+          "materialized_per_input": 0,
+          "lower_bound": 0.006115124437668084
+        },
+        {
+          "a": 1012208,
+          "b": 1894601,
+          "c": 1384821,
+          "n_per_input": 882393,
+          "shift": 372613,
+          "materialized_per_input": 0,
+          "lower_bound": 0.006115128236712356
+        },
+        {
+          "a": 1894602,
+          "b": 3546224,
+          "c": 2592042,
+          "n_per_input": 1651622,
+          "shift": 697440,
+          "materialized_per_input": 0,
+          "lower_bound": 0.006115136133240575
+        },
+        {
+          "a": 3546225,
+          "b": 6637651,
+          "c": 4851660,
+          "n_per_input": 3091426,
+          "shift": 1305435,
+          "materialized_per_input": 0,
+          "lower_bound": 0.006115134055904731
+        },
+        {
+          "a": 6637652,
+          "b": 12424035,
+          "c": 9081102,
+          "n_per_input": 5786383,
+          "shift": 2443450,
+          "materialized_per_input": 0,
+          "lower_bound": 0.00611513673832482
+        },
+        {
+          "a": 12424036,
+          "b": 23254707,
+          "c": 16997568,
+          "n_per_input": 10830671,
+          "shift": 4573532,
+          "materialized_per_input": 0,
+          "lower_bound": 0.006115136023671818
+        },
+        {
+          "a": 23254708,
+          "b": 43527034,
+          "c": 31815224,
+          "n_per_input": 20272326,
+          "shift": 8560516,
+          "materialized_per_input": 0,
+          "lower_bound": 0.006115136615750582
+        },
+        {
+          "a": 43527035,
+          "b": 81471792,
+          "c": 59550193,
+          "n_per_input": 37944757,
+          "shift": 16023158,
+          "materialized_per_input": 0,
+          "lower_bound": 0.006115136624288786
+        },
+        {
+          "a": 81471793,
+          "b": 152494949,
+          "c": 111463164,
+          "n_per_input": 71023156,
+          "shift": 29991371,
+          "materialized_per_input": 0,
+          "lower_bound": 0.006115136651463201
+        },
+        {
+          "a": 152494950,
+          "b": 285432649,
+          "c": 208631344,
+          "n_per_input": 132937699,
+          "shift": 56136394,
+          "materialized_per_input": 0,
+          "lower_bound": 0.006115136711423532
+        },
+        {
+          "a": 285432650,
+          "b": 534258987,
+          "c": 390506029,
+          "n_per_input": 248826337,
+          "shift": 105073379,
+          "materialized_per_input": 0,
+          "lower_bound": 0.006115136737425158
+        },
+        {
+          "a": 534258988,
+          "b": 1000000000,
+          "c": 730930221,
+          "n_per_input": 465741012,
+          "shift": 196671233,
+          "materialized_per_input": 0,
+          "lower_bound": 0.006115135667008159
+        }
+      ],
+      "probes": {
+        "rows_per_weight_scheme": 620,
+        "probes_per_scheme": 467,
+        "pairs_per_scheme": 289540,
+        "empty_probes": 2,
+        "signed_affine_mismatches": 0,
+        "max_fit_vs_direct_over_truth": 5.469185329489156e-13,
+        "max_fit_vs_sqrt_relative": 0.005786789987245824
+      }
+    }
+  ],
+  "continuous": [
+    {
+      "Lmax": 1000000,
+      "J": 8,
+      "positive_segments": 7,
+      "materialized_per_input": 8192,
+      "shift": 2224,
+      "a": 1.000000000001,
+      "b": 7.19685673001,
+      "finite_lower_bound": 0.05847659064872608,
+      "continuous_limit": 0.05847659168514239,
+      "gap": 1.0364163069431775e-09
+    },
+    {
+      "Lmax": 1000000,
+      "J": 16,
+      "positive_segments": 15,
+      "materialized_per_input": 8192,
+      "shift": 3169,
+      "a": 1.000000000001,
+      "b": 2.511886431508,
+      "finite_lower_bound": 0.013138493429536578,
+      "continuous_limit": 0.013138493458012688,
+      "gap": 2.847611035861064e-11
+    },
+    {
+      "Lmax": 1000000,
+      "J": 32,
+      "positive_segments": 31,
+      "materialized_per_input": 8192,
+      "shift": 3642,
+      "a": 1.000000000001,
+      "b": 1.561523005999,
+      "finite_lower_bound": 0.0030969389855743483,
+      "continuous_limit": 0.003096939028662092,
+      "gap": 4.308774387631886e-11
+    },
+    {
+      "Lmax": 1000000000,
+      "J": 8,
+      "positive_segments": 7,
+      "materialized_per_input": 8192,
+      "shift": 1519,
+      "a": 1.000000000001,
+      "b": 19.306977288831,
+      "finite_lower_bound": 0.1253462478932742,
+      "continuous_limit": 0.12534624902931776,
+      "gap": 1.1360435647755907e-09
+    },
+    {
+      "Lmax": 1000000000,
+      "J": 16,
+      "positive_segments": 15,
+      "materialized_per_input": 8192,
+      "shift": 2735,
+      "a": 1.000000000001,
+      "b": 3.981071705533,
+      "finite_lower_bound": 0.029240096218022458,
+      "continuous_limit": 0.029240096218501335,
+      "gap": 4.788773544373015e-13
+    },
+    {
+      "Lmax": 1000000000,
+      "J": 32,
+      "positive_segments": 31,
+      "materialized_per_input": 8192,
+      "shift": 3418,
+      "a": 1.000000000001,
+      "b": 1.951293422634,
+      "finite_lower_bound": 0.0069501578767098915,
+      "continuous_limit": 0.006950157900320647,
+      "gap": 2.3610755711667153e-11
+    }
+  ],
+  "totals": {
+    "integer_cells": 112,
+    "integer_cells_materialized": 71,
+    "integer_rows_materialized_per_input": 396664,
+    "probes_per_scheme": 1632,
+    "pairs_per_scheme": 747840,
+    "signed_affine_mismatches": 0,
+    "max_fit_vs_direct_over_truth": 8.546536049073243e-13,
+    "max_continuous_witness_gap": 1.1360435647755907e-09
+  },
+  "status": "PASS"
+}

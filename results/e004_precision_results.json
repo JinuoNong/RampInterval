@@ -1,0 +1,454 @@
+{
+  "results": [
+    {
+      "dataset": "Epoch_Seconds_1e9_Pos",
+      "arm": "Unshifted_FP64",
+      "ms": 5.07,
+      "max_rel_err": 2.434e-06,
+      "mean_rel_err": 2.651e-08,
+      "max_abs_err": 61.0,
+      "corrupted_pct": 0.04
+    },
+    {
+      "dataset": "Epoch_Seconds_1e9_Pos",
+      "arm": "Shifted_FP64",
+      "ms": 5.39,
+      "max_rel_err": 0.0,
+      "mean_rel_err": 0.0,
+      "max_abs_err": 0.0,
+      "corrupted_pct": 0.0
+    },
+    {
+      "dataset": "Epoch_Seconds_1e9_Pos",
+      "arm": "Unshifted_FP80",
+      "ms": 5.29,
+      "max_rel_err": 0.0,
+      "mean_rel_err": 0.0,
+      "max_abs_err": 0.0,
+      "corrupted_pct": 0.0
+    },
+    {
+      "dataset": "Epoch_Seconds_1e9_Pos",
+      "arm": "RampInterval_Shifted_FP80",
+      "ms": 4.82,
+      "max_rel_err": 0.0,
+      "mean_rel_err": 0.0,
+      "max_abs_err": 0.0,
+      "corrupted_pct": 0.0
+    },
+    {
+      "dataset": "Epoch_Seconds_1e9_Pos",
+      "arm": "RampInterval_Exact_Int128",
+      "ms": 4.71,
+      "max_rel_err": 0.0,
+      "mean_rel_err": 0.0,
+      "max_abs_err": 0.0,
+      "corrupted_pct": 0.0
+    },
+    {
+      "dataset": "Epoch_Millis_1e12_Pos",
+      "arm": "Unshifted_FP64",
+      "ms": 4.9,
+      "max_rel_err": 0.0002903,
+      "mean_rel_err": 4.707e-06,
+      "max_abs_err": 97850.0,
+      "corrupted_pct": 71.78
+    },
+    {
+      "dataset": "Epoch_Millis_1e12_Pos",
+      "arm": "Shifted_FP64",
+      "ms": 4.77,
+      "max_rel_err": 0.0,
+      "mean_rel_err": 0.0,
+      "max_abs_err": 0.0,
+      "corrupted_pct": 0.0
+    },
+    {
+      "dataset": "Epoch_Millis_1e12_Pos",
+      "arm": "Unshifted_FP80",
+      "ms": 5.21,
+      "max_rel_err": 0.0,
+      "mean_rel_err": 0.0,
+      "max_abs_err": 0.0,
+      "corrupted_pct": 0.0
+    },
+    {
+      "dataset": "Epoch_Millis_1e12_Pos",
+      "arm": "RampInterval_Shifted_FP80",
+      "ms": 5.23,
+      "max_rel_err": 0.0,
+      "mean_rel_err": 0.0,
+      "max_abs_err": 0.0,
+      "corrupted_pct": 0.0
+    },
+    {
+      "dataset": "Epoch_Millis_1e12_Pos",
+      "arm": "RampInterval_Exact_Int128",
+      "ms": 5.13,
+      "max_rel_err": 0.0,
+      "mean_rel_err": 0.0,
+      "max_abs_err": 0.0,
+      "corrupted_pct": 0.0
+    },
+    {
+      "dataset": "Epoch_Micros_1e15_Pos",
+      "arm": "Unshifted_FP64",
+      "ms": 4.88,
+      "max_rel_err": 0.1039,
+      "mean_rel_err": 0.0005,
+      "max_abs_err": 107100000.0,
+      "corrupted_pct": 99.46
+    },
+    {
+      "dataset": "Epoch_Micros_1e15_Pos",
+      "arm": "Shifted_FP64",
+      "ms": 4.77,
+      "max_rel_err": 0.0,
+      "mean_rel_err": 0.0,
+      "max_abs_err": 0.0,
+      "corrupted_pct": 0.0
+    },
+    {
+      "dataset": "Epoch_Micros_1e15_Pos",
+      "arm": "Unshifted_FP80",
+      "ms": 5.17,
+      "max_rel_err": 0.0003103,
+      "mean_rel_err": 2.603e-07,
+      "max_abs_err": 34090.0,
+      "corrupted_pct": 2.18
+    },
+    {
+      "dataset": "Epoch_Micros_1e15_Pos",
+      "arm": "RampInterval_Shifted_FP80",
+      "ms": 5.25,
+      "max_rel_err": 0.0,
+      "mean_rel_err": 0.0,
+      "max_abs_err": 0.0,
+      "corrupted_pct": 0.0
+    },
+    {
+      "dataset": "Epoch_Micros_1e15_Pos",
+      "arm": "RampInterval_Exact_Int128",
+      "ms": 5.15,
+      "max_rel_err": 0.0,
+      "mean_rel_err": 0.0,
+      "max_abs_err": 0.0,
+      "corrupted_pct": 0.0
+    },
+    {
+      "dataset": "Epoch_Nanos_1e18_Pos",
+      "arm": "Unshifted_FP64",
+      "ms": 4.88,
+      "max_rel_err": 107.2,
+      "mean_rel_err": 1.13,
+      "max_abs_err": 28620000000.0,
+      "corrupted_pct": 100.0
+    },
+    {
+      "dataset": "Epoch_Nanos_1e18_Pos",
+      "arm": "Shifted_FP64",
+      "ms": 4.77,
+      "max_rel_err": 0.0,
+      "mean_rel_err": 0.0,
+      "max_abs_err": 0.0,
+      "corrupted_pct": 0.0
+    },
+    {
+      "dataset": "Epoch_Nanos_1e18_Pos",
+      "arm": "Unshifted_FP80",
+      "ms": 5.22,
+      "max_rel_err": 1.672,
+      "mean_rel_err": 0.001054,
+      "max_abs_err": 19780000.0,
+      "corrupted_pct": 99.46
+    },
+    {
+      "dataset": "Epoch_Nanos_1e18_Pos",
+      "arm": "RampInterval_Shifted_FP80",
+      "ms": 5.25,
+      "max_rel_err": 0.0,
+      "mean_rel_err": 0.0,
+      "max_abs_err": 0.0,
+      "corrupted_pct": 0.0
+    },
+    {
+      "dataset": "Epoch_Nanos_1e18_Pos",
+      "arm": "RampInterval_Exact_Int128",
+      "ms": 5.15,
+      "max_rel_err": 0.0,
+      "mean_rel_err": 0.0,
+      "max_abs_err": 0.0,
+      "corrupted_pct": 0.0
+    },
+    {
+      "dataset": "Epoch_Millis_1e12_Cancel",
+      "arm": "Unshifted_FP64",
+      "ms": 4.9,
+      "max_rel_err": 0.0008438,
+      "mean_rel_err": 2.952e-06,
+      "max_abs_err": 334.0,
+      "corrupted_pct": 26.52
+    },
+    {
+      "dataset": "Epoch_Millis_1e12_Cancel",
+      "arm": "Shifted_FP64",
+      "ms": 4.77,
+      "max_rel_err": 0.0,
+      "mean_rel_err": 0.0,
+      "max_abs_err": 0.0,
+      "corrupted_pct": 0.0
+    },
+    {
+      "dataset": "Epoch_Millis_1e12_Cancel",
+      "arm": "Unshifted_FP80",
+      "ms": 5.15,
+      "max_rel_err": 0.0,
+      "mean_rel_err": 0.0,
+      "max_abs_err": 0.0,
+      "corrupted_pct": 0.0
+    },
+    {
+      "dataset": "Epoch_Millis_1e12_Cancel",
+      "arm": "RampInterval_Shifted_FP80",
+      "ms": 5.23,
+      "max_rel_err": 0.0,
+      "mean_rel_err": 0.0,
+      "max_abs_err": 0.0,
+      "corrupted_pct": 0.0
+    },
+    {
+      "dataset": "Epoch_Millis_1e12_Cancel",
+      "arm": "RampInterval_Exact_Int128",
+      "ms": 5.1,
+      "max_rel_err": 0.0,
+      "mean_rel_err": 0.0,
+      "max_abs_err": 0.0,
+      "corrupted_pct": 0.0
+    },
+    {
+      "dataset": "Epoch_Nanos_1e18_Cancel",
+      "arm": "Unshifted_FP64",
+      "ms": 4.88,
+      "max_rel_err": 178.7,
+      "mean_rel_err": 0.32,
+      "max_abs_err": 127600000.0,
+      "corrupted_pct": 100.0
+    },
+    {
+      "dataset": "Epoch_Nanos_1e18_Cancel",
+      "arm": "Shifted_FP64",
+      "ms": 4.79,
+      "max_rel_err": 0.0,
+      "mean_rel_err": 0.0,
+      "max_abs_err": 0.0,
+      "corrupted_pct": 0.0
+    },
+    {
+      "dataset": "Epoch_Nanos_1e18_Cancel",
+      "arm": "Unshifted_FP80",
+      "ms": 5.18,
+      "max_rel_err": 1.0,
+      "mean_rel_err": 0.0004106,
+      "max_abs_err": 83700.0,
+      "corrupted_pct": 96.02
+    },
+    {
+      "dataset": "Epoch_Nanos_1e18_Cancel",
+      "arm": "RampInterval_Shifted_FP80",
+      "ms": 5.24,
+      "max_rel_err": 0.0,
+      "mean_rel_err": 0.0,
+      "max_abs_err": 0.0,
+      "corrupted_pct": 0.0
+    },
+    {
+      "dataset": "Epoch_Nanos_1e18_Cancel",
+      "arm": "RampInterval_Exact_Int128",
+      "ms": 5.15,
+      "max_rel_err": 0.0,
+      "mean_rel_err": 0.0,
+      "max_abs_err": 0.0,
+      "corrupted_pct": 0.0
+    },
+    {
+      "dataset": "Span_20Min_Nanos_Pos",
+      "arm": "Unshifted_FP64",
+      "ms": 4.66,
+      "max_rel_err": 44290.0,
+      "mean_rel_err": 101.5,
+      "max_abs_err": 5301000000.0,
+      "corrupted_pct": 99.0
+    },
+    {
+      "dataset": "Span_20Min_Nanos_Pos",
+      "arm": "Shifted_FP64",
+      "ms": 4.59,
+      "max_rel_err": 0.07648,
+      "mean_rel_err": 0.0001269,
+      "max_abs_err": 3605.0,
+      "corrupted_pct": 93.2
+    },
+    {
+      "dataset": "Span_20Min_Nanos_Pos",
+      "arm": "Unshifted_FP80",
+      "ms": 5.41,
+      "max_rel_err": 282.6,
+      "mean_rel_err": 0.1845,
+      "max_abs_err": 4069000.0,
+      "corrupted_pct": 99.04
+    },
+    {
+      "dataset": "Span_20Min_Nanos_Pos",
+      "arm": "RampInterval_Shifted_FP80",
+      "ms": 5.17,
+      "max_rel_err": 0.0,
+      "mean_rel_err": 0.0,
+      "max_abs_err": 0.0,
+      "corrupted_pct": 0.0
+    },
+    {
+      "dataset": "Span_20Min_Nanos_Pos",
+      "arm": "RampInterval_Exact_Int128",
+      "ms": 4.96,
+      "max_rel_err": 0.0,
+      "mean_rel_err": 0.0,
+      "max_abs_err": 0.0,
+      "corrupted_pct": 0.0
+    },
+    {
+      "dataset": "Span_1Hour_Nanos_Cancel",
+      "arm": "Unshifted_FP64",
+      "ms": 4.69,
+      "max_rel_err": 8735.0,
+      "mean_rel_err": 24.09,
+      "max_abs_err": 300100000.0,
+      "corrupted_pct": 99.3
+    },
+    {
+      "dataset": "Span_1Hour_Nanos_Cancel",
+      "arm": "Shifted_FP64",
+      "ms": 4.57,
+      "max_rel_err": 0.04339,
+      "mean_rel_err": 0.0001234,
+      "max_abs_err": 795.0,
+      "corrupted_pct": 95.86
+    },
+    {
+      "dataset": "Span_1Hour_Nanos_Cancel",
+      "arm": "Unshifted_FP80",
+      "ms": 4.97,
+      "max_rel_err": 6.397,
+      "mean_rel_err": 0.03419,
+      "max_abs_err": 254500.0,
+      "corrupted_pct": 99.26
+    },
+    {
+      "dataset": "Span_1Hour_Nanos_Cancel",
+      "arm": "RampInterval_Shifted_FP80",
+      "ms": 5.05,
+      "max_rel_err": 0.0,
+      "mean_rel_err": 0.0,
+      "max_abs_err": 0.0,
+      "corrupted_pct": 0.0
+    },
+    {
+      "dataset": "Span_1Hour_Nanos_Cancel",
+      "arm": "RampInterval_Exact_Int128",
+      "ms": 4.99,
+      "max_rel_err": 0.0,
+      "mean_rel_err": 0.0,
+      "max_abs_err": 0.0,
+      "corrupted_pct": 0.0
+    },
+    {
+      "dataset": "Span_1Year_Nanos_Pos",
+      "arm": "Unshifted_FP64",
+      "ms": 4.68,
+      "max_rel_err": 3087.0,
+      "mean_rel_err": 4.71,
+      "max_abs_err": 6923000000.0,
+      "corrupted_pct": 99.0
+    },
+    {
+      "dataset": "Span_1Year_Nanos_Pos",
+      "arm": "Shifted_FP64",
+      "ms": 4.63,
+      "max_rel_err": 52.69,
+      "mean_rel_err": 0.118,
+      "max_abs_err": 133600000.0,
+      "corrupted_pct": 98.94
+    },
+    {
+      "dataset": "Span_1Year_Nanos_Pos",
+      "arm": "Unshifted_FP80",
+      "ms": 5.0,
+      "max_rel_err": 24.18,
+      "mean_rel_err": 0.01396,
+      "max_abs_err": 4230000.0,
+      "corrupted_pct": 98.8
+    },
+    {
+      "dataset": "Span_1Year_Nanos_Pos",
+      "arm": "RampInterval_Shifted_FP80",
+      "ms": 5.08,
+      "max_rel_err": 8192.0,
+      "mean_rel_err": 1.639,
+      "max_abs_err": 49340.0,
+      "corrupted_pct": 91.74
+    },
+    {
+      "dataset": "Span_1Year_Nanos_Pos",
+      "arm": "RampInterval_Exact_Int128",
+      "ms": 4.95,
+      "max_rel_err": 0.0,
+      "mean_rel_err": 0.0,
+      "max_abs_err": 0.0,
+      "corrupted_pct": 0.0
+    },
+    {
+      "dataset": "Span_1Year_Nanos_Cancel",
+      "arm": "Unshifted_FP64",
+      "ms": 4.69,
+      "max_rel_err": 100.9,
+      "mean_rel_err": 0.2924,
+      "max_abs_err": 428800000.0,
+      "corrupted_pct": 99.0
+    },
+    {
+      "dataset": "Span_1Year_Nanos_Cancel",
+      "arm": "Shifted_FP64",
+      "ms": 4.6,
+      "max_rel_err": 5.461,
+      "mean_rel_err": 0.01166,
+      "max_abs_err": 6813000.0,
+      "corrupted_pct": 98.92
+    },
+    {
+      "dataset": "Span_1Year_Nanos_Cancel",
+      "arm": "Unshifted_FP80",
+      "ms": 4.98,
+      "max_rel_err": 1.0,
+      "mean_rel_err": 0.0006419,
+      "max_abs_err": 256400.0,
+      "corrupted_pct": 96.74
+    },
+    {
+      "dataset": "Span_1Year_Nanos_Cancel",
+      "arm": "RampInterval_Shifted_FP80",
+      "ms": 5.08,
+      "max_rel_err": 512.0,
+      "mean_rel_err": 0.256,
+      "max_abs_err": 7014.0,
+      "corrupted_pct": 58.22
+    },
+    {
+      "dataset": "Span_1Year_Nanos_Cancel",
+      "arm": "RampInterval_Exact_Int128",
+      "ms": 4.95,
+      "max_rel_err": 0.0,
+      "mean_rel_err": 0.0,
+      "max_abs_err": 0.0,
+      "corrupted_pct": 0.0
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "acc_footprint": [
+    {
+      "exp": "e009_acc",
+      "dataset": "ClickBench_Sess_1M",
+      "arm": "Shifted_FP64",
+      "ms": 136.038,
+      "idx_mb": 50.23,
+      "bad_pct": 0.0,
+      "max_qrel": 0.0,
+      "nq": 200000
+    },
+    {
+      "exp": "e009_acc",
+      "dataset": "ClickBench_Sess_1M",
+      "arm": "Shifted_FP80",
+      "ms": 149.664,
+      "idx_mb": 83.71,
+      "bad_pct": 0.0,
+      "max_qrel": 0.0,
+      "nq": 200000
+    },
+    {
+      "exp": "e009_acc",
+      "dataset": "ClickBench_Sess_1M",
+      "arm": "Exact_Int128",
+      "ms": 157.437,
+      "idx_mb": 83.71,
+      "bad_pct": 0.0,
+      "max_qrel": 0.0,
+      "nq": 200000
+    },
+    {
+      "exp": "e009_acc",
+      "dataset": "TPCH_LineNum_Dollars_6M",
+      "arm": "Shifted_FP64",
+      "ms": 709.637,
+      "idx_mb": 274.71,
+      "bad_pct": 0.0,
+      "max_qrel": 2.422e-10,
+      "nq": 200000
+    },
+    {
+      "exp": "e009_acc",
+      "dataset": "TPCH_LineNum_Dollars_6M",
+      "arm": "Shifted_FP80",
+      "ms": 795.934,
+      "idx_mb": 457.86,
+      "bad_pct": 0.0,
+      "max_qrel": 0.0,
+      "nq": 200000
+    },
+    {
+      "exp": "e009_acc",
+      "dataset": "TPCH_LineNum_Dollars_6M",
+      "arm": "Exact_Int128",
+      "ms": 715.252,
+      "idx_mb": 457.86,
+      "bad_pct": 0.0,
+      "max_qrel": 0.0,
+      "nq": 200000
+    },
+    {
+      "exp": "e009_acc",
+      "dataset": "TPCH_LineNum_Cents_6M",
+      "arm": "Shifted_FP64",
+      "ms": 661.171,
+      "idx_mb": 274.71,
+      "bad_pct": 0.0,
+      "max_qrel": 5.607e-10,
+      "nq": 200000
+    },
+    {
+      "exp": "e009_acc",
+      "dataset": "TPCH_LineNum_Cents_6M",
+      "arm": "Shifted_FP80",
+      "ms": 729.401,
+      "idx_mb": 457.86,
+      "bad_pct": 0.0,
+      "max_qrel": 0.0,
+      "nq": 200000
+    },
+    {
+      "exp": "e009_acc",
+      "dataset": "TPCH_LineNum_Cents_6M",
+      "arm": "Exact_Int128",
+      "ms": 753.765,
+      "idx_mb": 457.86,
+      "bad_pct": 0.0,
+      "max_qrel": 0.0,
+      "nq": 200000
+    }
+  ],
+  "block_sensitivity": [
+    {
+      "exp": "e009_block",
+      "dataset": "ClickBench_Sess_200k",
+      "write_frac": 0.05,
+      "B": 32,
+      "ms": 28.83,
+      "ops_per_sec": 1734310.4,
+      "total_agg": 6306980292676.0
+    },
+    {
+      "exp": "e009_block",
+      "dataset": "ClickBench_Sess_200k",
+      "write_frac": 0.05,
+      "B": 64,
+      "ms": 28.809,
+      "ops_per_sec": 1735557.3,
+      "total_agg": 6306980292676.0
+    },
+    {
+      "exp": "e009_block",
+      "dataset": "ClickBench_Sess_200k",
+      "write_frac": 0.05,
+      "B": 128,
+      "ms": 32.475,
+      "ops_per_sec": 1539648.0,
+      "total_agg": 6306980292676.0
+    },
+    {
+      "exp": "e009_block",
+      "dataset": "ClickBench_Sess_200k",
+      "write_frac": 0.05,
+      "B": 256,
+      "ms": 46.657,
+      "ops_per_sec": 1071644.8,
+      "total_agg": 6306980292676.0
+    },
+    {
+      "exp": "e009_block",
+      "dataset": "ClickBench_Sess_200k",
+      "write_frac": 0.05,
+      "B": 512,
+      "ms": 68.153,
+      "ops_per_sec": 733641.7,
+      "total_agg": 6306980292676.0
+    },
+    {
+      "exp": "e009_block",
+      "dataset": "ClickBench_Sess_200k",
+      "write_frac": 0.05,
+      "B": 1024,
+      "ms": 123.56,
+      "ops_per_sec": 404662.3,
+      "total_agg": 6306980292676.0
+    },
+    {
+      "exp": "e009_block",
+      "dataset": "ClickBench_Sess_200k",
+      "write_frac": 0.5,
+      "B": 32,
+      "ms": 77.545,
+      "ops_per_sec": 644787.2,
+      "total_agg": 2890291736658.0
+    },
+    {
+      "exp": "e009_block",
+      "dataset": "ClickBench_Sess_200k",
+      "write_frac": 0.5,
+      "B": 64,
+      "ms": 48.952,
+      "ops_per_sec": 1021418.3,
+      "total_agg": 2890291736658.0
+    },
+    {
+      "exp": "e009_block",
+      "dataset": "ClickBench_Sess_200k",
+      "write_frac": 0.5,
+      "B": 128,
+      "ms": 46.872,
+      "ops_per_sec": 1066743.7,
+      "total_agg": 2890291736658.0
+    },
+    {
+      "exp": "e009_block",
+      "dataset": "ClickBench_Sess_200k",
+      "write_frac": 0.5,
+      "B": 256,
+      "ms": 68.404,
+      "ops_per_sec": 730956.4,
+      "total_agg": 2890291736658.0
+    },
+    {
+      "exp": "e009_block",
+      "dataset": "ClickBench_Sess_200k",
+      "write_frac": 0.5,
+      "B": 512,
+      "ms": 114.47,
+      "ops_per_sec": 436795.4,
+      "total_agg": 2890291736658.0
+    },
+    {
+      "exp": "e009_block",
+      "dataset": "ClickBench_Sess_200k",
+      "write_frac": 0.5,
+      "B": 1024,
+      "ms": 207.406,
+      "ops_per_sec": 241072.7,
+      "total_agg": 2890291736658.0
+    }
+  ]
+}
